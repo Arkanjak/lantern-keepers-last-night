@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Lantern Keeper's Last Night</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <header id="titlebar">
+    <h1>The Lantern Keeper's Last Night</h1>
+    <span id="objective">Light the lamp before the storm takes the ship.</span>
+  </header>
+  <div id="scene-wrap">
+    <canvas id="scene" width="960" height="540"></canvas>
+    <div id="verb-chip" hidden></div>
+    <div id="ending" hidden>
+      <h2>The ship is safe.</h2>
+      <p>Your beam held through the storm. Miso approves, in her way.</p>
+      <button id="restart-ending" type="button">Play again</button>
+    </div>
+  </div>
+  <section id="dialogue" aria-live="polite">
+    <span id="speaker">Keeper</span>
+    <p id="line">Storm glass is falling. Tonight the lamp matters.</p>
+    <span id="advance-hint">click or Enter</span>
+  </section>
+  <section id="inventory" aria-label="Inventory">
+    <span class="inv-label">Carrying</span>
+    <div id="slots"></div>
+    <button id="restart" type="button">Restart</button>
+  </section>
+  <footer id="help">Mouse: click to walk and use &middot; Tab: choose a hotspot &middot; Enter: use it &middot; I: choose an item &middot; Esc: close dialogue</footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
